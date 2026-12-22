@@ -116,7 +116,7 @@ services:
 
   # Office → PDF（避免与 Vite 默认的 3000 端口冲突）
   gotenberg:
-    image: gotenberg/gotenberg:8-libreoffice
+    image: gotenberg/gotenberg:9-libreoffice
     container_name: bidmind-gotenberg
     ports:
       - "3100:3000"
