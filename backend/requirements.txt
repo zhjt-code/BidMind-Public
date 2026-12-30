@@ -15,7 +15,7 @@ arq==0.28.0
 redis[hiredis]==5.2.1
 
 # 文档解析
-# pdfplumber 0.11.10 requires Pillow>=12.2.0.
+# pdfplumber 0.11.11 requires Pillow>=13.0.0; reportlab 5.2.0 also requires pillow>=13.0.0.
 pdfplumber==0.11.11
 PyMuPDF==2.3
 
@@ -50,7 +50,7 @@ beautifulsoup4>=4.15.0
 
 # 标书编写 - 非PDF素材解析
 openpyxl==3.1.5
-Pillow==12.3.0
+Pillow==13.0.0
 
 # 标书编写 - 事实型图示确定性渲染 (visuals 子模块, Agg后端无GUI依赖)
 matplotlib==3.11.2
