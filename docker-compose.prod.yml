@@ -341,7 +341,7 @@ services:
     container_name: bidmind-structure-3
 
   gotenberg:
-    image: ${REGISTRY:-}gotenberg/gotenberg:8-libreoffice
+    image: ${REGISTRY:-}gotenberg/gotenberg:9-libreoffice
     container_name: bidmind-gotenberg
     restart: unless-stopped
     environment:
